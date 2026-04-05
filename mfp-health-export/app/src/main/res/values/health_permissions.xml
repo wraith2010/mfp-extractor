@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="health_permissions">
+        <item>android.permission.health.READ_NUTRITION</item>
+        <item>android.permission.health.READ_EXERCISE</item>
+        <item>android.permission.health.READ_WEIGHT</item>
+        <item>android.permission.health.READ_TOTAL_CALORIES_BURNED</item>
+        <item>android.permission.health.READ_ACTIVE_CALORIES_BURNED</item>
+        <item>android.permission.health.READ_STEPS</item>
+        <item>android.permission.health.READ_HEALTH_DATA_HISTORY</item>
+    </array>
+</resources>
